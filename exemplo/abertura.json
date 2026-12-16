@@ -1,0 +1,12 @@
+{
+  "marca": "Luar Filmes",
+  "slogan": "histórias que acendem a noite",
+  "genero": "cinema",
+  "tom": "epico",
+  "duracaoAlvoSeg": 12,
+  "formato": "21:9",
+  "fps": 24,
+  "paleta": ["#14102E", "#E8B84B", "#B01E2E", "#F5EBD7"],
+  "elementos": ["lua cheia", "feixe do projetor", "cortina de veludo"],
+  "publico": "plateia de cinema independente"
+}
