@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-label="Marquise de cinema com letreiro de lâmpadas e cortinas de veludo">
+  <rect width="360" height="360" rx="28" fill="#120B18"/>
+  <!-- marquise -->
+  <rect x="36" y="34" width="288" height="104" rx="14" fill="#241436" stroke="#E8B84B" stroke-width="4"/>
+  <g fill="#FFE9A8">
+    <circle cx="58" cy="54" r="7"/><circle cx="94" cy="54" r="7" fill="#8A6A2A"/>
+    <circle cx="130" cy="54" r="7"/><circle cx="166" cy="54" r="7" fill="#8A6A2A"/>
+    <circle cx="202" cy="54" r="7"/><circle cx="238" cy="54" r="7" fill="#8A6A2A"/>
+    <circle cx="274" cy="54" r="7"/><circle cx="306" cy="54" r="7" fill="#8A6A2A"/>
+    <circle cx="58" cy="118" r="7" fill="#8A6A2A"/><circle cx="94" cy="118" r="7"/>
+    <circle cx="130" cy="118" r="7" fill="#8A6A2A"/><circle cx="166" cy="118" r="7"/>
+    <circle cx="202" cy="118" r="7" fill="#8A6A2A"/><circle cx="238" cy="118" r="7"/>
+    <circle cx="274" cy="118" r="7" fill="#8A6A2A"/><circle cx="306" cy="118" r="7"/>
+  </g>
+  <text x="180" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" letter-spacing="4" fill="#FFE9A8">844</text>
+  <!-- palco -->
+  <rect x="52" y="158" width="256" height="168" rx="8" fill="#0A0610" stroke="#3A2410" stroke-width="6"/>
+  <polygon points="180,312 110,196 250,196" fill="#FFE9A8" fill-opacity="0.14"/>
+  <circle cx="180" cy="216" r="20" fill="#F5EBD7"/>
+  <rect x="118" y="248" width="124" height="10" rx="5" fill="#E8B84B"/>
+  <rect x="140" y="268" width="80" height="6" rx="3" fill="#F5EBD7" fill-opacity="0.75"/>
+  <!-- cortinas abertas -->
+  <g>
+    <rect x="58" y="164" width="44" height="156" fill="#8E1622"/>
+    <rect x="70" y="164" width="10" height="156" fill="#6E0F1A"/>
+    <rect x="88" y="164" width="8" height="156" fill="#A51E2C"/>
+    <rect x="258" y="164" width="44" height="156" fill="#8E1622"/>
+    <rect x="268" y="164" width="10" height="156" fill="#6E0F1A"/>
+    <rect x="286" y="164" width="8" height="156" fill="#A51E2C"/>
+    <rect x="58" y="306" width="44" height="12" fill="#E8B84B"/>
+    <rect x="258" y="306" width="44" height="12" fill="#E8B84B"/>
+  </g>
+  <!-- bandô -->
+  <rect x="58" y="164" width="244" height="26" fill="#8E1622"/>
+  <rect x="58" y="186" width="244" height="5" fill="#E8B84B"/>
+</svg>
